@@ -20,7 +20,7 @@ I'm a Computer Science Engineering student in Luanda, Angola. I solve problems u
 
 - 🏁 Practice and compete on **Codeforces** and **AtCoder**
 - ⚙️ Build **REST APIs in C#** and **AI agents in Python**
-- 🚗 Co-developed a **car auction platform** with **.NET MAUI**
+- 🚗 Co-developed **Tronz**, a car auction platform with **.NET MAUI**, an **ASP.NET Core** API and real-time bidding via **SignalR**
 - 🛡️ Holder of the **CS50 Cybersecurity** certificate
 - 🇦🇴 Built the AI agent service for a public-data dashboard at **Wongola's App Bit Hackathon**
 - ♟️ Outside of code: chess, music and reading
@@ -53,8 +53,9 @@ Still early on the ladder, and climbing. I use **C++** for contests. Core topics
 
 | Project | What it is | Stack |
 |:--|:--|:--|
-| 🚗 [**Tronz**](https://github.com/HERDev00/Tronz-Main) | Vehicle auction platform with mobile app, built as a team | C#, .NET MAUI |
+| 🚗 **Tronz** | Mobile vehicle auction platform for the Angolan market: client and admin apps plus an API with live, real-time bidding. Final project of my high-school IT program, built by a team of three. | C#, .NET MAUI, ASP.NET Core 8, SignalR, PostgreSQL |
 | 🏛️ [**BiT: Public Data Dashboard (B2G)**](https://github.com/No-Country-simulation/S06-26-NC-Equipe-48) | Decision tool for public managers that consolidates open government data. I built the **AI agent service** that answers natural-language queries; the rest of the stack was built by the team. | Python, FastAPI, Gemini, PostgreSQL, Docker |
+
 ---
 
 ## 🏆 Hackathons & Certifications
@@ -101,7 +102,7 @@ I'm open to internships, collaborations and hackathon teams, especially in **bac
 
 <div align="center">
 
-### 💬 *"This was CS50."*
-**— David J. Malan**
+### 💬 *"...where you end up relative to yourself when you began."*
+**— David J. Malan, CS50**
 
 </div>
